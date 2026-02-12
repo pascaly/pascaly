@@ -37,5 +37,5 @@ Java, TypeScript, SQL, API design, authentication and authorization, operational
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/pascalcasadei/
-- Email: caly72@gmail.com
+- Email: pascal@wikifriend.net
 
