@@ -22,8 +22,7 @@ This profile is intentionally lightweight. Public repositories here focus on rev
 - Legacy repositories kept for historical context and clearly labeled as such
 
 ## Quick start
-Start with the pinned repositories for the most representative, review-friendly samples.
-
+Start here: jivinga-support-ops-stack (incident + support operating model).
 
 ## How I work
 - Reliability is a product feature, not a poster
