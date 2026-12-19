@@ -35,6 +35,6 @@ Start here: jivinga-support-ops-stack (incident + support operating model).
 Java, TypeScript, SQL, API design, authentication and authorization, operational workflows, delivery automation, and applied AI patterns (RAG, retrieval workflows).
 
 ## Contact
-- LinkedIn: https://www.linkedin.com/in/pascalcasadei/
-- Email: pascal@wikifriend.net
+- LinkedIn: https://www.linkedin.com/in/pascalcasadeivanraamsdonk/
+- Email: pascal@casadeivanraamsdonk.com
 
